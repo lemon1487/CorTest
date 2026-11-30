@@ -37,5 +37,11 @@ public class MainActivity extends AppCompatActivity {
                 mTextView.setText(count);
             }
         });
+
+        Button btn_clear = findViewById(R.id.btn_clear);
+        btn_clear.setOnClickListener(v -> {
+            count = 0;
+            mTextView.setText(count);
+        });
     }
 }
