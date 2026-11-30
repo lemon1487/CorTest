@@ -1,6 +1,9 @@
 package com.example.cortest;
 
-import android.os.Bundle;import android.widget.TextView;
+import android.os.Bundle;
+import android.view.View;
+import android.widget.Button;
+import android.widget.TextView;
 
 import androidx.activity.EdgeToEdge;
 import androidx.appcompat.app.AppCompatActivity;
@@ -11,6 +14,7 @@ import androidx.core.view.WindowInsetsCompat;
 public class MainActivity extends AppCompatActivity {
     private TextView mTextView;
     private int count = 0;
+    private Button btnAdd;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -24,5 +28,14 @@ public class MainActivity extends AppCompatActivity {
         });
         mTextView = findViewById(R.id.textView);
         mTextView.setText(count);
+
+        btnAdd = findViewById(R.id.btn_add);
+        btnAdd.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                count++;
+                mTextView.setText(count);
+            }
+        });
     }
 }
