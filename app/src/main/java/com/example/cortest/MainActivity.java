@@ -27,21 +27,21 @@ public class MainActivity extends AppCompatActivity {
             return insets;
         });
         mTextView = findViewById(R.id.textView);
-        mTextView.setText(count);
+        mTextView.setText("点击了" + count + "次");
 
         btnAdd = findViewById(R.id.btn_add);
         btnAdd.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
                 count++;
-                mTextView.setText(count);
+                mTextView.setText("点击了" + count + "次");
             }
         });
 
         Button btn_clear = findViewById(R.id.btn_clear);
         btn_clear.setOnClickListener(v -> {
             count = 0;
-            mTextView.setText(count);
+            mTextView.setText("点击了" + count + "次");
         });
     }
 }
